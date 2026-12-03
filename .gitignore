@@ -1,0 +1,16 @@
+# ---- Java / NetBeans build output ----
+build/
+*.class
+
+# NetBeans machine-specific settings
+**/nbproject/private/
+
+# ---- Delivery documents (kept local, not versioned) ----
+*.docx
+*.pptx
+
+# ---- OS / editor noise ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp

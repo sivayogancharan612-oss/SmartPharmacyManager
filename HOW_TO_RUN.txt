@@ -1,0 +1,19 @@
+﻿SmartPharmacyManager — Complete PDSA Delivery Package
+=====================================================
+
+1. RUN IMMEDIATELY (Java 17+ required):
+   Double-click or run in terminal:
+     java -jar "PDSA Project\dist\SmartPharmacyManager.jar"
+
+2. OPEN & RUN IN NETBEANS (or IntelliJ / VS Code):
+   - Open the folder: "PDSA Project"
+   - Ensure Project JDK is Java 17 or newer
+   - Press F6 (Main Class: com.pharmacy.ui.MainDashboard)
+
+3. INCLUDED FINAL DOCUMENTS & PRESENTATION:
+   - SmartPharmacyManager_Final_Presentation.pptx
+       9-slide Warm-Stone presentation (Dijkstra map, FEFO Min-Heap/Stack, Big-O table & speaker notes)
+   - SmartPharmacyManager_Complete_App_Details.docx
+       Full 4-layer architecture, all 20 Java files, 6 dashboards, seeded clinical/map data & demo script
+   - SmartPharmacyManager_Algorithms_and_DSA_Reference.docx
+       Deep-dive into Dijkstra's Shortest Path + all 11 Zero-Collection Custom DSAs + 22 Viva Q&As
