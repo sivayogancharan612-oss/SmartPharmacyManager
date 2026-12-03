@@ -10,6 +10,16 @@
 
 ---
 
+## 📸 Preview
+
+**FEFO Dynamics** — the live expiry-risk dashboard, showing the FEFO Risk Wave, the Binary Min-Heap tree, the `ExpiryMinHeap` priority queue with `Extract-Min O(log n)`, and the batch entry form that syncs 3 data structures at once.
+
+![SmartPharmacyManager — FEFO Dynamics dashboard](screenshots/fefo-dynamics-dashboard.png)
+
+*Warm-Stone clinical UI: 6 top-pill dashboards, acid-lime accents and hand-drawn `Graphics2D` charts — no charting library.*
+
+---
+
 ## 🚀 Quick Start
 
 **Option 1 — run the prebuilt JAR (Java 17+ required)**
