@@ -4,7 +4,7 @@
 
 ![Java](https://img.shields.io/badge/Java-17-E76F51?logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/UI-Swing%20%2B%20Graphics2D-5A5B56)
-![Build](https://img.shields.io/badge/build-Ap%20ache%20Ant%20(NetBooks)-D4A017)
+![Build](https://img.shields.io/badge/build-Apache%20Ant%20%2B%20NetBeans-D4A017)
 ![PDSA](https://img.shields.io/badge/PDSA-11%20Custom%20DSAs-E6FF2A)
 ![Collections](https://img.shields.io/badge/java.util.Collections-NONE%20%E2%80%94%200%20uses-brightgreen)
 
